@@ -1,4 +1,4 @@
-<section id="portfolio" class="work-section"><div class="container">
+<section id="portfolio" class="work-section"><div class="portfolio-shell">
   <h2>Projects</h2>
   <div class="project-grid">
   {% for post in site.posts %}{% unless post.pending %}
@@ -11,6 +11,9 @@
     </article>
   {% endunless %}{% endfor %}
   </div>
+  {% assign upcoming = site.posts | where: "pending", true %}
+  {% if upcoming.size > 0 %}
   <h3 class="forthcoming-heading">Coming soon</h3>
   <ul class="forthcoming">{% for post in site.posts %}{% if post.pending %}<li>{{ post.title }}</li>{% endif %}{% endfor %}</ul>
+  {% endif %}
 </div></section>
