@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">{% include head.html %}<body>
+{% include nav.html %}
+<main class="project-detail">
+  <p><a href="{{ '/' | relative_url }}#portfolio">← All projects</a></p>
+  <h1>{{ page.title }}</h1>
+  {% if page.pending %}<p>Coming soon.</p>{% else %}
+  <p class="project-deck">{{ page.description }}</p>
+  {{ content }}
+  {% if page.project-url %}<p><a class="project-action" href="{{ page.project-url }}">{{ page.link-label | default: 'Read the project' }}</a></p>{% endif %}
+  {% if page.evidence-url %}<p><a href="{{ page.evidence-url }}">Read the test evidence (PDF)</a></p>{% endif %}
+  {% endif %}
+</main>{% include footer.html %}</body></html>

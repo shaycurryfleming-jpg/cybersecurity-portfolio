@@ -1,0 +1,32 @@
+---
+layout: "project"
+title: "SecureAssist AI"
+permalink: "/projects/secureassist-ai/"
+img: "secureassist-trust-hub.jpg"
+alt: "SecureAssist AI Trust Hub"
+description: "What keeps running after an agent loses access? I compared two shutdown designs in a local account-review prototype."
+featured: true
+project-url: "https://drive.google.com/file/d/1yKRsusgZ5AMlohBr0vrvYg1wenJUr_-3/view"
+link-label: "Read the case study (PDF)"
+evidence-url: "https://drive.google.com/file/d/1-JM7SvS1_zHjf6KCrG8sXXvzhaHonHEO/view"
+---
+
+## The account review
+
+I queued two jobs for one account and a reminder for another. Then I stopped the first agent before any of its work came due.
+
+| Work item | Stop the agent only | Check access when the job runs |
+| --- | --- | --- |
+| Document lookup | Completed | Denied |
+| Queued follow-up | Completed | Denied |
+| Other account’s reminder | Completed | Completed |
+
+The reminder mattered to me. In customer success, stopping work on one account should still leave us able to follow through for another.
+
+## Who could use an approved ticket?
+
+In a separate test, a reviewer approved one encryption-policy change. The parent agent and its worker each tried to apply it. Both were denied. Their attempts left the original policy and approval intact. The authorized change service then applied the update and consumed the ticket. All ten checks passed.
+
+## What the evidence covers
+
+The pilot used synthetic records, a local queue, and a 4.5-second observation window per run. The next question is whether independent services produce matching records when work is delayed. The case study includes a risk register, architecture diagrams, and a control assurance matrix.

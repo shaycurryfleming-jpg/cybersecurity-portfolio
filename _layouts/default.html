@@ -1,16 +1,10 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 {% include head.html %}
-
-<body id="page-top" class="index">
+<body id="page-top">
+  <a class="sr-only sr-only-focusable" href="#portfolio">Skip to projects</a>
   {% include nav.html %}
   {% include header.html %}
-  {% include portfolio_grid.html %}
-  {% include about.html %}
-
+  <main>{% include portfolio_grid.html %}{% include about.html %}</main>
   {% include footer.html %}
-  {% include modals.html %}
-  {% include js.html %}
-</body>
-
-</html>
+</body></html>
