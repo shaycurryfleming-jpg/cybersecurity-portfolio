@@ -25,3 +25,17 @@ section.work-section,section.about-shay{padding:62px 0}section h2{font-size:clam
 footer .footer-above{background:#173c38}footer a,footer .footer-above a{color:white}footer h3{font:600 20px "Segoe UI",sans-serif}
 @media(max-width:767px){header .container.hero-content{grid-template-columns:1fr 110px;padding-top:30px;padding-bottom:30px;gap:12px}.project-grid,.about-content{grid-template-columns:1fr}.featured .project-art{flex-basis:80px}.project-card{padding:15px;gap:14px}.project-art{flex-basis:62px}section.work-section,section.about-shay{padding:35px 0}.about-content{gap:0}.hero-content h1{font-size:38px}}
 @media(max-width:420px){header .container.hero-content{grid-template-columns:1fr}.hero-content img{grid-row:1;max-width:95px;margin:0}.portfolio-nav a{margin-right:9px}}
+
+.pilot-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 20px;
+  margin: 26px 0;
+}
+.pilot-figures img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 6px;
+  border: 1px solid var(--line);
+}

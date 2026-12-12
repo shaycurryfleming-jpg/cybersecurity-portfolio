@@ -30,3 +30,14 @@ In a separate test, a reviewer approved one encryption-policy change. The parent
 ## What the evidence covers
 
 The pilot used synthetic records, a local queue, and a 4.5-second observation window per run. The next question is whether independent services produce matching records when work is delayed. The case study includes a risk register, architecture diagrams, and a control assurance matrix.
+
+<div class="pilot-figures">
+  <a href="{{ '/img/portfolio/shutdown-results.png' | relative_url }}">
+    <img src="{{ '/img/portfolio/shutdown-results.png' | relative_url }}" width="1080" height="1200" loading="lazy" alt="Two queued jobs stopped when access was checked again. The other account’s reminder ran in both tests.">
+    View shutdown results
+  </a>
+  <a href="{{ '/img/portfolio/approval-results.png' | relative_url }}">
+    <img src="{{ '/img/portfolio/approval-results.png' | relative_url }}" width="1080" height="1200" loading="lazy" alt="The parent agent and worker were denied. The authorized change service applied the ticket once.">
+    View approval results
+  </a>
+</div>
