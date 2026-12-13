@@ -1,0 +1,13 @@
+<section id="certifications" class="work-section credentials" aria-labelledby="credentials-title">
+  <div class="portfolio-shell">
+    <h2 id="credentials-title">Certifications</h2>
+    <ul class="credential-list">
+      {% for course in site.data.certifications %}
+      <li>
+        <a href="{{ course.verify }}">{{ course.title | escape }}</a>
+        <span>{{ course.issuer }} &middot; {{ course.completed }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

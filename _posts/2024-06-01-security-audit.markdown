@@ -2,8 +2,8 @@
 layout: project
 title: Botium Toys Security Audit
 permalink: /projects/security-audit/
-img: audit.png
-alt: "Security audit illustration"
+img: security-audit-purple.jpg
+alt: "Audit checklist with a shield"
 description: "A toy retailer has a working firewall, but everyone on staff can reach its internal data. Which gaps should the team close first?"
 ---
 
