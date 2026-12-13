@@ -1,7 +1,10 @@
 <section id="portfolio" class="work-section"><div class="portfolio-shell">
   <h2>Projects</h2>
   <div class="project-grid">
-  {% for post in site.posts %}{% unless post.pending %}
+  {% assign featured = site.posts | where: "featured", true %}
+  {% assign remaining = site.posts | where_exp: "post", "post.featured != true" %}
+  {% assign projects = featured | concat: remaining %}
+  {% for post in projects %}{% unless post.pending %}
     <article class="project-card{% if post.featured %} featured{% endif %}">
       <a class="project-art" href="{{ post.url | relative_url }}" aria-label="{{ post.title | escape }}">
         <img src="{{ '/img/portfolio/' | append: post.img | relative_url }}" alt="{{ post.alt | escape }}" loading="lazy">

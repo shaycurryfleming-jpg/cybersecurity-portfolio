@@ -125,3 +125,18 @@ footer h3 { font: 600 20px "Segoe UI", sans-serif; }
   .project-detail table { font-size: 15px; }
   .project-detail td, .project-detail th { padding: 6px; }
 }
+
+.credentials { border-top: 1px solid var(--line); background: #f6f0fa; }
+.credential-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
+.credential-list li { border-top: 1px solid var(--line); padding: .85em 0; }
+.credential-list a { font-weight: 650; }
+.credential-list span { display: block; margin-top: .15em; font-size: .88em; color: #614d6b; }
+.report-link { display: inline-flex; align-items: center; gap: 14px; font-weight: 650; }
+.report-link img { object-fit: contain; border-radius: 8px; }
+.project-detail pre code { white-space: pre; overflow-wrap: normal; }
+.project-detail pre { overflow-x: auto; }
+@media (max-width: 600px) {
+  .credential-list { grid-template-columns: 1fr; }
+  .portfolio-nav .portfolio-shell { flex-wrap: wrap; gap: 6px 22px; }
+  .portfolio-nav .portfolio-shell > div { flex-wrap: wrap; gap: 8px 16px; }
+}
