@@ -23,7 +23,7 @@ social:
 email:
   email-url: mailto:shaycurry.fleming@gmail.com
 location:
-  - line: Katy, Texas
+  - line: Issaquah, Washington
 credits: 'Based on the <a href="https://github.com/CoachBeau/cyber-base">Merit America portfolio template</a> and the <a href="https://startbootstrap.com/theme/freelancer">Freelancer theme</a>. Cybersecurity icons by <a href="https://www.flaticon.com/free-icons/cyber-attack">Freepik on Flaticon</a>.'
 markdown: kramdown
 permalink: pretty
