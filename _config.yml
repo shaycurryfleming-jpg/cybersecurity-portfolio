@@ -1,7 +1,7 @@
 title: Shalanda Renee Curry
 description: "Cybersecurity and AI governance projects by Shalanda Renee Curry, including SecureAssist AI and hands-on work through Merit America."
 keywords: "cybersecurity, AI governance, risk assessment, incident response"
-skills: "AI governance, risk, and customer operations"
+skills: "Customer success leadership, AI adoption, and cybersecurity"
 meta_author: "Curry, Shalanda Renee"
 url: "https://shaycurryfleming-jpg.github.io"
 baseurl: "/cybersecurity-portfolio"
@@ -23,7 +23,7 @@ social:
 email:
   email-url: mailto:shaycurry.fleming@gmail.com
 location:
-  - line: Issaquah, Washington
+  - line: Houston, TX
 credits: 'Based on the <a href="https://github.com/CoachBeau/cyber-base">Merit America portfolio template</a> and the <a href="https://startbootstrap.com/theme/freelancer">Freelancer theme</a>. Cybersecurity icons by <a href="https://www.flaticon.com/free-icons/cyber-attack">Freepik on Flaticon</a>.'
 markdown: kramdown
 permalink: pretty
