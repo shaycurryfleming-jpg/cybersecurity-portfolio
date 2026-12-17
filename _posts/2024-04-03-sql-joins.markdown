@@ -1,17 +1,17 @@
 ---
 layout: "project"
-title: "Investigating Login Records with SQL"
+title: "SQL Query Investigation"
 permalink: "/projects/sql-investigation/"
 img: "sql.png"
 alt: "SQL database illustration"
-description: "I filtered login attempts by time, date, and country, then narrowed employee records by department and office."
-project-url: "https://docs.google.com/document/d/1AMXyVCgtdw8fM6sFbcJzSvanafn2Sp-zzxB1QdN8tdc/preview"
-link-label: "Read the SQL write-up"
+description: "I wrote six SQL queries in a training lab to narrow down a login investigation and identify computers due for a security update."
+project-url: "https://shaycurryfleming-jpg.github.io/cybersecurity-portfolio/documents/sql-query-investigation.pdf"
+link-label: "View the SQL filters (PDF)"
 ---
 
-## Which logins failed after hours?
+## Which sign-ins deserved a closer look?
 
-I needed two conditions to be true in the practice dataset. An attempt had to occur after 6 p.m. and it had to fail.
+Would a failed attempt at exactly 6 p.m. count? In this exercise, no. The request covered failures **after** 6 p.m., so I used `>` for the cutoff and `AND` to check the outcome.
 
 ```sql
 SELECT *
@@ -20,4 +20,19 @@ WHERE login_time > '18:00:00'
   AND success = FALSE;
 ```
 
-I also used OR to compare two dates and LIKE to match office prefixes. The employee queries answered a different question: which teams or offices should receive a targeted update?
+I ran two more searches on the same table, each with its own filter.
+
+- **Timing.** I used `OR` to pull attempts from May 9, 2022, the date of the event, and May 8, the day before. This time, I included both successful and failed attempts.
+- **Location.** The data used both `MEX` and `MEXICO` for Mexico. Excluding just one would have left some of those records in the results. I used `NOT` with `LIKE 'MEX%'` to exclude both.
+
+## Which computers needed an update?
+
+I switched to the `employees` table. The `device_id` field connected each employee record to a machine the team could check. I used three separate filters for the rollout.
+
+- For Marketing, I paired the department with the office pattern `East-%` to select only the East building.
+- For Finance and Sales, I used `OR` so either department qualified.
+- For the remaining rollout, I excluded Information Technology because that team’s devices had already received the update.
+
+## What the results could tell me
+
+The login filters gave me a set of events to review. A timestamp or a country code alone couldn’t tell me who was at the keyboard. I’d check the account’s usual activity before escalating.

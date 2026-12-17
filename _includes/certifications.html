@@ -1,12 +1,12 @@
 <section id="certifications" class="work-section credentials" aria-labelledby="credentials-title">
   <div class="portfolio-shell">
     <h2 id="credentials-title">Certifications</h2>
-    {% assign issuers = site.data.certifications | group_by: "issuer" %}
-    {% for issuer in issuers %}
+    {% assign groups = site.data.certifications | group_by: "section" %}
+    {% for group in groups %}
     <div class="credential-group">
-      <h3>{% if issuer.name == 'Google' %}Google cybersecurity courses{% else %}{{ issuer.name | escape }}{% endif %}</h3>
+      <h3>{{ group.name | escape }}</h3>
       <ul class="credential-list">
-        {% for course in issuer.items %}
+        {% for course in group.items %}
         <li>
           <a href="{{ course.verify }}">{{ course.title | escape }}</a>
           <span>{{ course.completed }}</span>

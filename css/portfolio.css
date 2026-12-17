@@ -156,3 +156,11 @@ footer h3 { font: 650 19px/1.3 var(--font); }
   .portfolio-nav .portfolio-shell { flex-wrap: wrap; gap: 0 22px; }
   .portfolio-nav .portfolio-shell > div { flex-wrap: wrap; gap: 8px 16px; }
 }
+
+.lab-note { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 16px 0; }
+.lab-note h3 { display: inline; font-size: 19px; margin: 0 14px 0 0; }
+.lab-note time { white-space: nowrap; color: #614d6b; font-size: .9em; }
+.lab-note ul { margin: 10px 0 0; padding-left: 20px; }
+.lab-note li + li { margin-top: .25em; }
+.lab-note li::marker { color: var(--accent); }
+@media print { .lab-note { break-inside: avoid; } }
